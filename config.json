@@ -1,0 +1,26 @@
+{
+  "topics": {
+    "General": 1,
+    "Linear Control Systems": 2,
+    "Electrotechnics": 3,
+    "Signal Theory": 4,
+    "Analog Electronics": 5,
+    "Software Engineering": 6,
+    "Language & Communication": 7,
+    "Accounting & Business Management": 8,
+    "Networks & Protocols": 9,
+    "Resources": 19,
+    "Announcements": 21
+  },
+  "gmail": {
+    "check_interval_seconds": 30,
+    "max_results_per_check": 10
+  },
+  "text_handling": {
+    "font_regular": "Thmanyah-Regular.otf",
+    "font_bold": "Thmanyah-Bold.otf"
+  },
+  "files": {
+    "max_file_size_mb": 50
+  }
+}
