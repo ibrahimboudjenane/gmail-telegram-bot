@@ -1,0 +1,1394 @@
+2026-08-06 10:19:29,568 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:19:29,580 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:19:29,580 - INFO - 🚀 البوت بدأ الشغل!
+2026-08-06 10:19:29,580 - INFO - ⏰ فحص Gmail كل 300 ثانية (5 دقائق)
+2026-08-06 10:19:30,272 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-06 10:19:30,361 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-06 10:19:30,365 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-06 10:19:30,366 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-06 10:19:30,366 - INFO - Scheduler started
+2026-08-06 10:19:30,366 - INFO - Application started
+2026-08-06 10:19:39,582 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:24:39 UTC)" (scheduled at 2026-08-06 09:19:39.565667+00:00)
+2026-08-06 10:19:41,493 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-06 10:19:43,557 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:24:39 UTC)" executed successfully
+2026-08-06 10:19:43,558 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:19:53,663 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:20:03,775 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:20:13,879 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:20:23,982 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:20:46,306 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:20:46,315 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:20:46,315 - INFO - 🚀 البوت بدأ الشغل!
+2026-08-06 10:20:46,315 - INFO - ⏰ فحص Gmail كل 300 ثانية (5 دقائق)
+2026-08-06 10:20:46,651 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-06 10:20:46,738 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-06 10:20:46,742 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-06 10:20:46,743 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-06 10:20:46,743 - INFO - Scheduler started
+2026-08-06 10:20:46,743 - INFO - Application started
+2026-08-06 10:20:56,315 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:25:56 UTC)" (scheduled at 2026-08-06 09:20:56.304778+00:00)
+2026-08-06 10:20:56,332 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-06 10:20:58,441 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:25:56 UTC)" executed successfully
+2026-08-06 10:20:58,442 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:21:08,551 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:21:18,641 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:21:46,976 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:21:46,989 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:21:46,989 - INFO - 🚀 البوت بدأ الشغل!
+2026-08-06 10:21:46,989 - INFO - ⏰ فحص Gmail كل 300 ثانية (5 دقائق)
+2026-08-06 10:21:47,369 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-06 10:21:47,456 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-06 10:21:47,460 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-06 10:21:47,460 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-06 10:21:47,461 - INFO - Scheduler started
+2026-08-06 10:21:47,461 - INFO - Application started
+2026-08-06 10:21:56,987 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:26:56 UTC)" (scheduled at 2026-08-06 09:21:56.973714+00:00)
+2026-08-06 10:21:57,026 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-06 10:21:58,900 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:26:56 UTC)" executed successfully
+2026-08-06 10:21:58,901 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:22:08,996 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:22:24,588 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:22:24,596 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:22:24,596 - INFO - 🚀 البوت بدأ الشغل!
+2026-08-06 10:22:24,596 - INFO - ⏰ فحص Gmail كل 300 ثانية (5 دقائق)
+2026-08-06 10:22:24,926 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-06 10:22:25,011 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-06 10:22:25,015 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-06 10:22:25,016 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-06 10:22:25,016 - INFO - Scheduler started
+2026-08-06 10:22:25,016 - INFO - Application started
+2026-08-06 10:22:34,596 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:27:34 UTC)" (scheduled at 2026-08-06 09:22:34.586434+00:00)
+2026-08-06 10:22:34,613 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-06 10:22:58,060 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:22:58,074 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-06 10:22:58,074 - INFO - 🚀 البوت بدأ الشغل!
+2026-08-06 10:22:58,074 - INFO - ⏰ فحص Gmail كل 300 ثانية (5 دقائق)
+2026-08-06 10:22:59,434 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-06 10:22:59,533 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-06 10:22:59,537 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-06 10:22:59,538 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-06 10:22:59,538 - INFO - Scheduler started
+2026-08-06 10:22:59,538 - INFO - Application started
+2026-08-06 10:23:08,065 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:28:08 UTC)" (scheduled at 2026-08-06 09:23:08.052497+00:00)
+2026-08-06 10:23:08,082 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-06 10:23:09,785 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-06 09:28:08 UTC)" executed successfully
+2026-08-06 10:23:09,791 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:23:19,886 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:23:29,975 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-06 10:23:40,066 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:20:44,531 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:20:44,549 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:20:44,549 - INFO - 🚀 البوت بدأ الشغل (فحص كل 300 ثانية)
+2026-08-07 11:21:23,025 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:21:23,036 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:21:23,037 - INFO - 🚀 البوت بدأ الشغل (فحص كل 300 ثانية)
+2026-08-07 11:24:54,195 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:24:54,207 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:24:54,207 - INFO - 🚀 البوت بدأ الشغل (فحص كل 300 ثانية)
+2026-08-07 11:24:54,757 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-07 11:24:54,842 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-07 11:24:54,846 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-07 11:24:54,847 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-07 11:24:54,848 - INFO - Scheduler started
+2026-08-07 11:24:54,848 - INFO - Application started
+2026-08-07 11:24:55,137 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:24:55,324 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:25:04,200 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:30:04 UTC)" (scheduled at 2026-08-07 10:25:04.193007+00:00)
+2026-08-07 11:25:06,285 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-07 11:25:08,646 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:30:04 UTC)" executed successfully
+2026-08-07 11:25:08,648 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:25:18,742 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:25:28,839 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:25:39,065 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:25:49,234 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:25:59,327 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:26:09,430 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:26:19,538 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:26:29,635 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:26:39,729 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:26:50,013 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:00,106 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:11,151 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:16,236 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:16,880 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:22,674 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:23,442 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:27,899 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:28,021 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:33,425 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:33,763 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:36,193 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:36,373 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:38,175 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:38,344 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:39,741 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:39,927 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:41,023 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:41,205 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:42,411 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:42,543 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:43,787 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:43,948 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:48,003 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:48,192 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:49,460 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:27:49,602 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:27:59,581 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:10,226 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:20,352 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:21,528 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:23,546 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:28:25,954 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:26,201 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:28:32,305 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:32,738 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:28:34,709 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:34,918 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:28:37,044 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:37,255 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:28:47,204 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:28:57,321 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:07,419 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:27,767 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:29:27,778 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:29:27,778 - INFO - 🚀 البوت بدأ الشغل (فحص كل 300 ثانية)
+2026-08-07 11:29:28,285 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-07 11:29:28,397 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-07 11:29:28,401 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-07 11:29:28,402 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-07 11:29:28,403 - INFO - Scheduler started
+2026-08-07 11:29:28,403 - INFO - Application started
+2026-08-07 11:29:37,765 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:34:37 UTC)" (scheduled at 2026-08-07 10:29:37.764317+00:00)
+2026-08-07 11:29:38,533 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-07 11:29:42,017 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:42,314 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:29:42,319 - INFO - ⏳ أضيف للـ pending: ibrahimxx2006@gmail.com
+2026-08-07 11:29:42,323 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:34:37 UTC)" executed successfully
+2026-08-07 11:29:47,996 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:48,289 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:29:48,411 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:29:51,101 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:51,233 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:29:52,486 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-08-07 11:29:52,761 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:29:52,972 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:29:54,970 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:29:55,087 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:29:55,199 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:30:06,896 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:30:17,407 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:30:27,549 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:30:37,658 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:30:47,839 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:30:57,976 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:08,081 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:18,243 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:28,342 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:35,189 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:35,549 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:31:45,322 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:31:55,450 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:05,580 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:15,674 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:25,777 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:35,881 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:45,994 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:32:56,769 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:06,903 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:17,022 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:27,171 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:37,273 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:47,888 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:58,511 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:33:59,552 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:34:01,204 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:34:09,825 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:34:21,205 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:34:37,771 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:39:37 UTC)" (scheduled at 2026-08-07 10:34:37.764317+00:00)
+2026-08-07 11:34:49,496 - ERROR - ❌ خطأ في فحص Gmail: [Errno 11001] getaddrinfo failed
+2026-08-07 11:34:54,513 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:39:37 UTC)" executed successfully
+2026-08-07 11:35:47,149 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:36:23,883 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:36:24,827 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:36:30,661 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\http11.py", line 136, in handle_async_request
+    raise exc
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_async\http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.READ_NUM_BYTES, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_backends\anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\gmail_telegram_bot\gmail_bot\main.py", line 284, in pending_command
+    await update.message.reply_text("✅ ماكاينش إيميلات معلقة حالياً")
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 1762, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 2909, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 1029, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<18 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 333, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcsinfo\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_httpxrequest.py", line 309, in do_request
+    raise TimedOut from err
+telegram.error.TimedOut: Timed out
+2026-08-07 11:36:35,119 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:36:35,884 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:36:36,291 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:36:48,570 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:47:39,962 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:47:39,997 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-07 11:47:39,998 - INFO - 🚀 البوت بدأ الشغل (فحص كل 300 ثانية)
+2026-08-07 11:47:40,617 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-08-07 11:47:40,729 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-08-07 11:47:40,735 - INFO - Added job "check_gmail_job" to job store "default"
+2026-08-07 11:47:40,736 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-08-07 11:47:40,736 - INFO - Scheduler started
+2026-08-07 11:47:40,737 - INFO - Application started
+2026-08-07 11:47:49,970 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:52:49 UTC)" (scheduled at 2026-08-07 10:47:49.958211+00:00)
+2026-08-07 11:47:50,079 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-08-07 11:47:52,755 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:47:53,068 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:47:53,095 - INFO - ⏳ أضيف للـ pending: ibrahimxx2006@gmail.com
+2026-08-07 11:47:53,104 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:52:49 UTC)" executed successfully
+2026-08-07 11:48:02,855 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:12,981 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:22,649 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:23,081 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:48:23,262 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:48:24,615 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:24,758 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:48:24,911 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-08-07 11:48:25,154 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-08-07 11:48:25,342 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:48:27,354 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:27,460 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-08-07 11:48:27,606 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-08-07 11:48:37,469 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:47,568 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:48:57,672 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:07,774 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:17,887 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:28,001 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:38,105 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:48,209 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:49:58,322 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:08,468 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:18,593 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:28,901 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:39,032 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:49,150 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:50:59,266 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:51:09,431 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:51:19,531 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:51:29,636 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:51:39,751 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:51:49,963 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:00,086 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:10,209 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:20,490 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:30,605 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:40,719 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:52:49,963 - INFO - Running job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:57:49 UTC)" (scheduled at 2026-08-07 10:52:49.958211+00:00)
+2026-08-07 11:52:50,648 - INFO - Job "check_gmail_job (trigger: interval[0:05:00], next run at: 2026-08-07 10:57:49 UTC)" executed successfully
+2026-08-07 11:52:50,823 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:00,921 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:11,020 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:21,129 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:31,251 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:41,505 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:53:51,643 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:01,740 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:11,866 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:21,984 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:32,085 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:42,187 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:54:52,285 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:02,394 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:12,498 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:22,593 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:32,691 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:42,807 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:55:52,907 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-08-07 11:56:03,011 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:26:28,922 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:26:28,932 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:26:28,932 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:26:29,396 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:26:29,487 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:26:29,491 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:26:29,493 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:26:29,493 - INFO - Scheduler started
+2026-09-20 14:26:29,494 - INFO - Application started
+2026-09-20 14:26:38,923 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:27:08 UTC)" (scheduled at 2026-09-20 13:26:38.921399+00:00)
+2026-09-20 14:26:40,317 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:26:40,322 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:26:40,692 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:26:40,700 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:27:08 UTC)" executed successfully
+2026-09-20 14:26:50,456 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:00,693 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:08,928 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:27:38 UTC)" (scheduled at 2026-09-20 13:27:08.921399+00:00)
+2026-09-20 14:27:09,911 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:27:10,272 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:27:10,277 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:27:38 UTC)" executed successfully
+2026-09-20 14:27:10,806 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:20,913 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:31,006 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:38,924 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:28:08 UTC)" (scheduled at 2026-09-20 13:27:38.921399+00:00)
+2026-09-20 14:27:39,822 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:27:40,246 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:27:40,253 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:28:08 UTC)" executed successfully
+2026-09-20 14:27:41,244 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:27:51,340 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:01,520 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:08,936 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:28:38 UTC)" (scheduled at 2026-09-20 13:28:08.921399+00:00)
+2026-09-20 14:28:09,672 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:28:10,054 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:28:10,065 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:28:38 UTC)" executed successfully
+2026-09-20 14:28:11,761 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:21,999 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:32,093 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:38,924 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:29:08 UTC)" (scheduled at 2026-09-20 13:28:38.921399+00:00)
+2026-09-20 14:28:41,841 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:28:43,045 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:28:44,456 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:28:44,473 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:29:08 UTC)" executed successfully
+2026-09-20 14:28:53,914 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:29:05,656 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:29:08,929 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:29:38 UTC)" (scheduled at 2026-09-20 13:29:08.921399+00:00)
+2026-09-20 14:29:14,722 - ERROR - ❌ خطأ في فحص Gmail: ('disabled_client: The OAuth client was disabled.', {'error': 'disabled_client', 'error_description': 'The OAuth client was disabled.'})
+2026-09-20 14:29:16,650 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:29:21,143 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:29:21,152 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:29:38 UTC)" executed successfully
+2026-09-20 14:41:35,817 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:41:35,824 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:41:35,824 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:41:36,415 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:41:36,511 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:41:36,516 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:41:36,517 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:41:36,518 - INFO - Scheduler started
+2026-09-20 14:41:36,519 - INFO - Application started
+2026-09-20 14:41:45,824 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:42:15 UTC)" (scheduled at 2026-09-20 13:41:45.815980+00:00)
+2026-09-20 14:41:46,934 - ERROR - ❌ خطأ في فحص Gmail: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})
+2026-09-20 14:41:47,104 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:41:47,282 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:41:47,288 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:42:15 UTC)" executed successfully
+2026-09-20 14:41:57,212 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:42:07,552 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:42:15,834 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:42:45 UTC)" (scheduled at 2026-09-20 13:42:15.815980+00:00)
+2026-09-20 14:42:16,905 - ERROR - ❌ خطأ في فحص Gmail: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})
+2026-09-20 14:42:17,588 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-20 14:42:17,600 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:42:45 UTC)" executed successfully
+2026-09-20 14:42:17,663 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:42:27,767 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:45:00,953 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:45:00,959 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:45:00,959 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:45:05,876 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:45:06,729 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:45:06,731 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:45:06,732 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:45:06,732 - INFO - Scheduler started
+2026-09-20 14:45:06,733 - INFO - Application started
+2026-09-20 14:45:10,961 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:45:40 UTC)" (scheduled at 2026-09-20 13:45:10.947042+00:00)
+2026-09-20 14:47:45,198 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:47:45,204 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:47:45,204 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:47:49,013 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:47:49,100 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:47:49,102 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:47:49,102 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:47:49,103 - INFO - Scheduler started
+2026-09-20 14:47:49,103 - INFO - Application started
+2026-09-20 14:47:55,206 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:48:25 UTC)" (scheduled at 2026-09-20 13:47:55.196602+00:00)
+2026-09-20 14:49:54,372 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:49:54,377 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:49:54,377 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:49:54,945 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:49:55,112 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:49:55,117 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:49:55,118 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:49:55,119 - INFO - Scheduler started
+2026-09-20 14:49:55,120 - INFO - Application started
+2026-09-20 14:50:04,379 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:50:34 UTC)" (scheduled at 2026-09-20 13:50:04.371857+00:00)
+2026-09-20 14:52:55,551 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:52:55,557 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:52:55,557 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:52:56,269 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:52:56,360 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:52:56,365 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:52:56,367 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:52:56,367 - INFO - Scheduler started
+2026-09-20 14:52:56,368 - INFO - Application started
+2026-09-20 14:52:56,646 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-20 14:53:05,553 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:53:35 UTC)" (scheduled at 2026-09-20 13:53:05.550086+00:00)
+2026-09-20 14:53:38,831 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:53:38,835 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:53:38,836 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:53:39,540 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:53:39,639 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:53:39,643 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:53:39,644 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:53:39,645 - INFO - Scheduler started
+2026-09-20 14:53:39,646 - INFO - Application started
+2026-09-20 14:53:48,847 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:54:18 UTC)" (scheduled at 2026-09-20 13:53:48.830457+00:00)
+2026-09-20 14:55:34,906 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:55:34,911 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 14:55:34,911 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 14:55:35,565 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 14:55:35,659 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 14:55:35,664 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 14:55:35,665 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 14:55:35,666 - INFO - Scheduler started
+2026-09-20 14:55:35,667 - INFO - Application started
+2026-09-20 14:55:44,906 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 13:56:14 UTC)" (scheduled at 2026-09-20 13:55:44.904870+00:00)
+2026-09-20 15:08:30,203 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:08:30,211 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:08:30,211 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:08:30,770 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:08:30,868 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:08:30,873 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:08:30,875 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:08:30,876 - INFO - Scheduler started
+2026-09-20 15:08:30,876 - INFO - Application started
+2026-09-20 15:08:40,213 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:09:10 UTC)" (scheduled at 2026-09-20 14:08:40.201155+00:00)
+2026-09-20 15:11:37,909 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:11:37,917 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:11:37,918 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:11:38,686 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:11:38,781 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:11:38,783 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:11:38,783 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:11:38,783 - INFO - Scheduler started
+2026-09-20 15:11:38,784 - INFO - Application started
+2026-09-20 15:11:47,918 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:12:17 UTC)" (scheduled at 2026-09-20 14:11:47.904223+00:00)
+2026-09-20 15:13:08,459 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:13:08,465 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:13:08,465 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:13:08,883 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:13:08,973 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:13:08,978 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:13:08,979 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:13:08,979 - INFO - Scheduler started
+2026-09-20 15:13:08,980 - INFO - Application started
+2026-09-20 15:13:18,470 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:13:48 UTC)" (scheduled at 2026-09-20 14:13:18.453658+00:00)
+2026-09-20 15:16:39,993 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:16:40,003 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:16:40,003 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:16:40,568 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:16:40,663 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:16:40,668 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:16:40,670 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:16:40,670 - INFO - Scheduler started
+2026-09-20 15:16:40,671 - INFO - Application started
+2026-09-20 15:16:49,999 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:17:19 UTC)" (scheduled at 2026-09-20 14:16:49.988024+00:00)
+2026-09-20 15:17:25,339 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:17:25,345 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:17:25,345 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:17:25,734 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:17:25,829 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:17:25,834 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:17:25,835 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:17:25,836 - INFO - Scheduler started
+2026-09-20 15:17:25,836 - INFO - Application started
+2026-09-20 15:17:35,351 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:18:05 UTC)" (scheduled at 2026-09-20 14:17:35.338070+00:00)
+2026-09-20 15:29:38,437 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:29:38,449 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:29:38,449 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:29:39,188 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:29:39,283 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:29:39,288 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:29:39,289 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:29:39,289 - INFO - Scheduler started
+2026-09-20 15:29:39,290 - INFO - Application started
+2026-09-20 15:29:48,443 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:30:18 UTC)" (scheduled at 2026-09-20 14:29:48.431360+00:00)
+2026-09-20 15:32:22,985 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:32:22,992 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:32:22,992 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:32:23,512 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:32:23,599 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:32:23,602 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:32:23,603 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:32:23,604 - INFO - Scheduler started
+2026-09-20 15:32:23,604 - INFO - Application started
+2026-09-20 15:32:32,981 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:33:02 UTC)" (scheduled at 2026-09-20 14:32:32.980117+00:00)
+2026-09-20 15:35:34,509 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:35:34,518 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:35:34,519 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:35:35,993 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:35:36,096 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:35:36,101 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:35:36,103 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:35:36,103 - INFO - Scheduler started
+2026-09-20 15:35:36,104 - INFO - Application started
+2026-09-20 15:35:44,520 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:36:14 UTC)" (scheduled at 2026-09-20 14:35:44.507063+00:00)
+2026-09-20 15:38:33,704 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:38:33,712 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:38:33,712 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:38:34,515 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:38:34,603 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:38:34,607 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:38:34,609 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:38:34,609 - INFO - Scheduler started
+2026-09-20 15:38:34,611 - INFO - Application started
+2026-09-20 15:38:43,713 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:39:13 UTC)" (scheduled at 2026-09-20 14:38:43.701186+00:00)
+2026-09-20 15:42:06,631 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:42:06,642 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:42:06,643 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:42:07,403 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:42:07,494 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:42:07,499 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:42:07,500 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:42:07,501 - INFO - Scheduler started
+2026-09-20 15:42:07,502 - INFO - Application started
+2026-09-20 15:42:16,635 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:42:46 UTC)" (scheduled at 2026-09-20 14:42:16.627545+00:00)
+2026-09-20 15:49:33,777 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:49:33,786 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-20 15:49:33,786 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-20 15:49:34,566 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-20 15:49:34,657 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-20 15:49:34,662 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-20 15:49:34,665 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-20 15:49:34,666 - INFO - Scheduler started
+2026-09-20 15:49:34,667 - INFO - Application started
+2026-09-20 15:49:43,782 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-20 14:50:13 UTC)" (scheduled at 2026-09-20 14:49:43.774637+00:00)
+2026-09-25 10:00:22,206 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-25 10:00:22,216 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-25 10:00:22,216 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-25 10:00:23,104 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-25 10:00:23,190 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-25 10:00:23,192 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-25 10:00:23,193 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-25 10:00:23,193 - INFO - Scheduler started
+2026-09-25 10:00:23,194 - INFO - Application started
+2026-09-25 10:00:23,935 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:00:32,200 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:01:02 UTC)" (scheduled at 2026-09-25 09:00:32.193040+00:00)
+2026-09-25 10:00:51,653 - INFO - "GET /?state=Lgi3qQfF3wQKmb7VvuDXepPto7YIsg&iss=https://accounts.google.com&code=4/0AXlqoi790Y97Gjw7sQqHS-VlkBff7H4-p4pRCj1_fnm4tDJWWMiZWd8bNvOm5l2P5SpK-A&scope=https://www.googleapis.com/auth/gmail.readonly%20https://www.googleapis.com/auth/gmail.modify HTTP/1.1" 200 65
+2026-09-25 10:00:52,583 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-09-25 10:00:53,848 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:01:02 UTC)" executed successfully
+2026-09-25 10:00:53,851 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:02,196 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:01:32 UTC)" (scheduled at 2026-09-25 09:01:02.193040+00:00)
+2026-09-25 10:01:02,586 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:01:32 UTC)" executed successfully
+2026-09-25 10:01:02,708 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:03,069 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:01:07,513 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:07,691 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:01:09,569 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:09,754 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:01:19,687 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:29,981 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:32,195 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:02:02 UTC)" (scheduled at 2026-09-25 09:01:32.193040+00:00)
+2026-09-25 10:01:32,460 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:02:02 UTC)" executed successfully
+2026-09-25 10:01:40,092 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:01:50,193 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:00,407 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:02,205 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:02:32 UTC)" (scheduled at 2026-09-25 09:02:02.193040+00:00)
+2026-09-25 10:02:02,489 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:02:32 UTC)" executed successfully
+2026-09-25 10:02:10,507 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:23,141 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:24,574 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:24,964 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:02:32,204 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:03:02 UTC)" (scheduled at 2026-09-25 09:02:32.193040+00:00)
+2026-09-25 10:02:32,468 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:03:02 UTC)" executed successfully
+2026-09-25 10:02:32,645 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:33,002 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:02:35,370 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:36,043 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:02:45,472 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:48,627 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:02:48,999 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:02:58,734 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:02,203 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:03:32 UTC)" (scheduled at 2026-09-25 09:03:02.193040+00:00)
+2026-09-25 10:03:03,909 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:04,277 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:03:04,314 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:03:04,321 - INFO - ⏳ أضيف للـ pending: ibrahimboudjenane10@gmail.com
+2026-09-25 10:03:04,324 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:03:32 UTC)" executed successfully
+2026-09-25 10:03:07,224 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:07,344 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:08,102 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:03:12,813 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:12,931 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:16,697 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:18,150 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:19,301 - ERROR - خطأ في معالجة مرفق Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf: Timed out
+2026-09-25 10:03:19,383 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-09-25 10:03:21,192 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:21,388 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:21,445 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:03:21,645 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:24,758 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:27,058 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:27,665 - ERROR - خطأ في معالجة مرفق Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf: Timed out
+2026-09-25 10:03:27,685 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-09-25 10:03:29,582 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:29,599 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:29,820 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:29,825 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 242, in button_callback
+    await query.edit_message_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:30,365 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:32,203 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:04:02 UTC)" (scheduled at 2026-09-25 09:03:32.193040+00:00)
+2026-09-25 10:03:32,481 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:04:02 UTC)" executed successfully
+2026-09-25 10:03:32,650 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:33,867 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:36,376 - ERROR - خطأ في معالجة مرفق Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf: Timed out
+2026-09-25 10:03:36,411 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-09-25 10:03:38,028 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:38,266 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:03:38,645 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:03:38,806 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:38,812 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 194, in button_callback
+    await query.answer()
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 189, in answer
+    return await self.get_bot().answer_callback_query(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 935, in answer_callback_query
+    return await super().answer_callback_query(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 3944, in answer_callback_query
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Query is too old and response timeout expired or query id is invalid
+2026-09-25 10:03:39,019 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:39,258 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:03:39,393 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:40,898 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:40,915 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 265, in button_callback
+    await query.edit_message_text(text="✅ تم (بدون Permanent)")
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:41,109 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:41,307 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:41,313 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 265, in button_callback
+    await query.edit_message_text(text="✅ تم (بدون Permanent)")
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:41,491 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:41,656 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:41,661 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 265, in button_callback
+    await query.edit_message_text(text="✅ تم (بدون Permanent)")
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:41,990 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:42,180 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:42,186 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 265, in button_callback
+    await query.edit_message_text(text="✅ تم (بدون Permanent)")
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:42,370 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:03:42,586 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 400 Bad Request"
+2026-09-25 10:03:42,589 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\Desktop\gmail_telegram_bot\gmail_telegram_bot\gmail_bot\main.py", line 265, in button_callback
+    await query.edit_message_text(text="✅ تم (بدون Permanent)")
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_callbackquery.py", line 268, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_message.py", line 3659, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 1664, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4047, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 610, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 745, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 382, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-09-25 10:03:48,314 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:03:58,415 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:02,206 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:04:32 UTC)" (scheduled at 2026-09-25 09:04:02.193040+00:00)
+2026-09-25 10:04:02,481 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:04:32 UTC)" executed successfully
+2026-09-25 10:04:08,604 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:18,703 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:23,480 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:23,909 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:28,024 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:28,162 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:29,695 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:29,896 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:31,026 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:31,175 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:32,197 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:05:02 UTC)" (scheduled at 2026-09-25 09:04:32.193040+00:00)
+2026-09-25 10:04:32,471 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:05:02 UTC)" executed successfully
+2026-09-25 10:04:32,474 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:32,608 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:33,683 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:33,834 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:35,088 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:35,221 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:36,557 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:36,707 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:46,689 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:47,579 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:47,964 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:49,957 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:50,175 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:51,797 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:52,003 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:04:53,797 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:04:53,943 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:05:02,210 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:05:32 UTC)" (scheduled at 2026-09-25 09:05:02.193040+00:00)
+2026-09-25 10:05:03,870 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:05:03,875 - INFO - ⏳ أضيف للـ pending: ibrahimboudjenane10@gmail.com
+2026-09-25 10:05:03,877 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:05:32 UTC)" executed successfully
+2026-09-25 10:05:03,918 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:06,410 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:06,543 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:05:06,740 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:05:12,995 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:13,310 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:05:13,499 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-09-25 10:05:13,737 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:05:13,960 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:05:17,959 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:18,174 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-09-25 10:05:18,382 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/editMessageText "HTTP/1.1 200 OK"
+2026-09-25 10:05:28,067 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:32,207 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:06:02 UTC)" (scheduled at 2026-09-25 09:05:32.193040+00:00)
+2026-09-25 10:05:32,484 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:06:02 UTC)" executed successfully
+2026-09-25 10:05:38,174 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:48,554 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:05:58,732 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:02,204 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:06:32 UTC)" (scheduled at 2026-09-25 09:06:02.193040+00:00)
+2026-09-25 10:06:02,525 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:06:32 UTC)" executed successfully
+2026-09-25 10:06:08,828 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:19,070 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:25,299 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:26,450 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:06:32,203 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:07:02 UTC)" (scheduled at 2026-09-25 09:06:32.193040+00:00)
+2026-09-25 10:06:33,068 - ERROR - خطأ في تحويل النص لصورة: name '_draw_rtl' is not defined
+2026-09-25 10:06:33,700 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/sendMessage "HTTP/1.1 200 OK"
+2026-09-25 10:06:34,099 - INFO - ✅ تم الإرسال مباشرة (Permanent): ibrahimboudjenane10@gmail.com
+2026-09-25 10:06:34,100 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:07:02 UTC)" executed successfully
+2026-09-25 10:06:35,454 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:45,695 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:06:55,793 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:02,206 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:07:32 UTC)" (scheduled at 2026-09-25 09:07:02.193040+00:00)
+2026-09-25 10:07:02,499 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:07:32 UTC)" executed successfully
+2026-09-25 10:07:05,970 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:16,129 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:26,394 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:32,197 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:08:02 UTC)" (scheduled at 2026-09-25 09:07:32.193040+00:00)
+2026-09-25 10:07:32,470 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:08:02 UTC)" executed successfully
+2026-09-25 10:07:36,688 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:46,779 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:07:56,964 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:02,213 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:08:32 UTC)" (scheduled at 2026-09-25 09:08:02.193040+00:00)
+2026-09-25 10:08:02,493 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:08:32 UTC)" executed successfully
+2026-09-25 10:08:07,065 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:17,164 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:27,254 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:32,205 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:09:02 UTC)" (scheduled at 2026-09-25 09:08:32.193040+00:00)
+2026-09-25 10:08:32,485 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:09:02 UTC)" executed successfully
+2026-09-25 10:08:37,348 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:47,551 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:08:57,647 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:02,204 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:09:32 UTC)" (scheduled at 2026-09-25 09:09:02.193040+00:00)
+2026-09-25 10:09:02,476 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:09:32 UTC)" executed successfully
+2026-09-25 10:09:07,824 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:18,031 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:28,130 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:32,207 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:10:02 UTC)" (scheduled at 2026-09-25 09:09:32.193040+00:00)
+2026-09-25 10:09:32,484 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:10:02 UTC)" executed successfully
+2026-09-25 10:09:38,348 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:48,582 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:09:58,689 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:02,195 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:10:32 UTC)" (scheduled at 2026-09-25 09:10:02.193040+00:00)
+2026-09-25 10:10:02,450 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:10:32 UTC)" executed successfully
+2026-09-25 10:10:08,855 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:19,095 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:29,293 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:32,205 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:11:02 UTC)" (scheduled at 2026-09-25 09:10:32.193040+00:00)
+2026-09-25 10:10:32,475 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:11:02 UTC)" executed successfully
+2026-09-25 10:10:39,575 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:49,815 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:10:59,916 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:11:02,210 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:11:32 UTC)" (scheduled at 2026-09-25 09:11:02.193040+00:00)
+2026-09-25 10:11:02,652 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:11:32 UTC)" executed successfully
+2026-09-25 10:11:10,148 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:11:20,332 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:11:30,427 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:11:32,208 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:02 UTC)" (scheduled at 2026-09-25 09:11:32.193040+00:00)
+2026-09-25 10:11:32,626 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:02 UTC)" executed successfully
+2026-09-25 10:11:40,588 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:11:50,709 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:12:00,849 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 10:12:02,206 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:32 UTC)" (scheduled at 2026-09-25 09:12:02.193040+00:00)
+2026-09-25 10:12:02,530 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:32 UTC)" executed successfully

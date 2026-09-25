@@ -1,9 +1,0 @@
-.env
-client_secret.json
-token.json
-temp_files/
-__pycache__/
-*.pyc
-bot.log
-pending_emails.json
-approved_history.json

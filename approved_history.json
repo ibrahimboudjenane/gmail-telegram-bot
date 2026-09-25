@@ -1,0 +1,96 @@
+{
+  "approved": [
+    {
+      "id": "19fdbc328d08712e",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimxx2006@gmail.com",
+      "subject": "test",
+      "body": "hi how are you?",
+      "attachments": [],
+      "status": "approved",
+      "decided_on": "2026-08-07T11:29:52"
+    },
+    {
+      "id": "19fdbc67c8d95328",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimxx2006@gmail.com",
+      "subject": "(بدون عنوان)",
+      "body": "i am fine and you",
+      "attachments": [],
+      "status": "approved",
+      "decided_on": "2026-08-07T11:48:25"
+    },
+    {
+      "id": "1a0d7cd7bea46c64",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimboudjenane10@gmail.com",
+      "subject": "test",
+      "body": "hi this is test mail",
+      "attachments": [
+        {
+          "filename": "Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf",
+          "attachment_id": "ANGjdJ-Qwl7rdPZY__OlM2fLadZq_3uKnIq6VJ-iHUIMNwjk05cS4SWKj5thNXrYp6wODNrMgW97ZY3mYESR1teLX_LQr7QvNd0p2864CgBcP8CpZ4Fo1-Y5wy1JFxnftdDHonT1rFKrVWwuuMvjatIFlFpLkG48E5tA5H9eXrPbQDe_mQQfXxyk6fQwjixc3vFR9Cv6tClBwuk1Pu2TyzS8nlRiDgFK_BPBHGUVvFTzdLSTwrWRwyoL1cHR4hiYVNIvWE6nPOExIq8icpvZLDTXzWOxRatffhFVAqM7BaDEl6Jn8jR3Kt5w7uz3NDoldsMWglvNq7v0cSTineDrgGCbbhiM85NIojOSVf82XzBx8XFMiBlEyqC5O1y_ZUdrqhJ-RqN8biQ-dH71kjV-",
+          "mime_type": "application/pdf",
+          "size": 778551
+        }
+      ],
+      "status": "approved",
+      "decided_on": "2026-09-25T10:03:21"
+    },
+    {
+      "id": "1a0d7cd7bea46c64",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimboudjenane10@gmail.com",
+      "subject": "test",
+      "body": "hi this is test mail",
+      "attachments": [
+        {
+          "filename": "Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf",
+          "attachment_id": "ANGjdJ-Qwl7rdPZY__OlM2fLadZq_3uKnIq6VJ-iHUIMNwjk05cS4SWKj5thNXrYp6wODNrMgW97ZY3mYESR1teLX_LQr7QvNd0p2864CgBcP8CpZ4Fo1-Y5wy1JFxnftdDHonT1rFKrVWwuuMvjatIFlFpLkG48E5tA5H9eXrPbQDe_mQQfXxyk6fQwjixc3vFR9Cv6tClBwuk1Pu2TyzS8nlRiDgFK_BPBHGUVvFTzdLSTwrWRwyoL1cHR4hiYVNIvWE6nPOExIq8icpvZLDTXzWOxRatffhFVAqM7BaDEl6Jn8jR3Kt5w7uz3NDoldsMWglvNq7v0cSTineDrgGCbbhiM85NIojOSVf82XzBx8XFMiBlEyqC5O1y_ZUdrqhJ-RqN8biQ-dH71kjV-",
+          "mime_type": "application/pdf",
+          "size": 778551
+        }
+      ],
+      "status": "approved",
+      "decided_on": "2026-09-25T10:03:29"
+    },
+    {
+      "id": "1a0d7cd7bea46c64",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimboudjenane10@gmail.com",
+      "subject": "test",
+      "body": "hi this is test mail",
+      "attachments": [
+        {
+          "filename": "Schedule-First-Semester-1st-Year-–-2025_2026-v2 (1).pdf",
+          "attachment_id": "ANGjdJ-Qwl7rdPZY__OlM2fLadZq_3uKnIq6VJ-iHUIMNwjk05cS4SWKj5thNXrYp6wODNrMgW97ZY3mYESR1teLX_LQr7QvNd0p2864CgBcP8CpZ4Fo1-Y5wy1JFxnftdDHonT1rFKrVWwuuMvjatIFlFpLkG48E5tA5H9eXrPbQDe_mQQfXxyk6fQwjixc3vFR9Cv6tClBwuk1Pu2TyzS8nlRiDgFK_BPBHGUVvFTzdLSTwrWRwyoL1cHR4hiYVNIvWE6nPOExIq8icpvZLDTXzWOxRatffhFVAqM7BaDEl6Jn8jR3Kt5w7uz3NDoldsMWglvNq7v0cSTineDrgGCbbhiM85NIojOSVf82XzBx8XFMiBlEyqC5O1y_ZUdrqhJ-RqN8biQ-dH71kjV-",
+          "mime_type": "application/pdf",
+          "size": 778551
+        }
+      ],
+      "status": "approved",
+      "decided_on": "2026-09-25T10:03:38"
+    },
+    {
+      "id": "1a0d7cf44e58e28b",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimboudjenane10@gmail.com",
+      "subject": "test 2",
+      "body": "hi how are you?",
+      "attachments": [],
+      "status": "approved",
+      "decided_on": "2026-09-25T10:05:13"
+    },
+    {
+      "id": "1a0d7d0b79351b49",
+      "sender_name": "ibrahim boudjenane",
+      "sender_email": "ibrahimboudjenane10@gmail.com",
+      "subject": "test3",
+      "body": "i am fine thank you",
+      "attachments": [],
+      "status": "approved",
+      "decided_on": "2026-09-25T10:06:34"
+    }
+  ],
+  "rejected": []
+}
