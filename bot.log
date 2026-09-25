@@ -1392,3 +1392,486 @@ telegram.error.BadRequest: Message is not modified: specified new message conten
 2026-09-25 10:12:00,849 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
 2026-09-25 10:12:02,206 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:32 UTC)" (scheduled at 2026-09-25 09:12:02.193040+00:00)
 2026-09-25 10:12:02,530 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 09:12:32 UTC)" executed successfully
+2026-09-25 14:43:18,440 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-25 14:43:18,449 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-09-25 14:43:18,450 - INFO - 🚀 البوت بدأ الشغل (فحص كل 30 ثانية)
+2026-09-25 14:43:19,069 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getMe "HTTP/1.1 200 OK"
+2026-09-25 14:43:19,165 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/deleteWebhook "HTTP/1.1 200 OK"
+2026-09-25 14:43:19,173 - INFO - Added job "check_gmail_job" to job store "default"
+2026-09-25 14:43:19,175 - INFO - Added job "auto_cleanup_job" to job store "default"
+2026-09-25 14:43:19,176 - INFO - Scheduler started
+2026-09-25 14:43:19,177 - INFO - Application started
+2026-09-25 14:43:23,796 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:43:23,800 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:43:28,448 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:43:58 UTC)" (scheduled at 2026-09-25 13:43:28.435075+00:00)
+2026-09-25 14:43:29,551 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-09-25 14:43:30,483 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:43:58 UTC)" executed successfully
+2026-09-25 14:43:30,485 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:43:30,490 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:43:37,517 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:43:37,521 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:43:43,457 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:43:43,462 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:43:52,668 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:43:52,672 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:43:58,439 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:44:28 UTC)" (scheduled at 2026-09-25 13:43:58.435075+00:00)
+2026-09-25 14:43:58,712 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:44:28 UTC)" executed successfully
+2026-09-25 14:44:06,178 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:44:06,184 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:44:24,077 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 14:44:25,913 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:44:25,916 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-09-25 14:44:28,438 - INFO - Running job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:44:58 UTC)" (scheduled at 2026-09-25 13:44:28.435075+00:00)
+2026-09-25 14:44:28,922 - INFO - Job "check_gmail_job (trigger: interval[0:00:30], next run at: 2026-09-25 13:44:58 UTC)" executed successfully
+2026-09-25 14:44:37,114 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 14:44:47,354 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 200 OK"
+2026-09-25 14:44:47,764 - INFO - HTTP Request: POST https://api.telegram.org/bot8877161249:AAFAIxBdQh_GrmYWVgVKv-C93iNN1tx6mj4/getUpdates "HTTP/1.1 409 Conflict"
+2026-09-25 14:44:47,768 - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 753, in _network_loop_retry
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 747, in do_action
+    return action_cb_task.result()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\futures.py", line 199, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 304, in __step_run_and_handle_result
+    result = coro.send(None)
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 377, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 649, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 4366, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 623, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_extbot.py", line 355, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\_bot.py", line 652, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 201, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\mcs\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\request\_baserequest.py", line 384, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
