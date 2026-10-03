@@ -1,11 +1,12 @@
 """
-main.py
-البرنامج الرئيسي: يراقب Gmail، ويبعث للـ Telegram (مباشرة أو عبر موافقة)
+main.py (محدّث لـ IMAP)
+البرنامج الرئيسي: يراقب Gmail عبر IMAP، ويبعث للـ Telegram (مباشرة أو عبر موافقة)
 تشغيل: python main.py
 """
 
 import logging
 import os
+import html
 from pathlib import Path
 from datetime import time
 import asyncio
@@ -31,7 +32,7 @@ ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
 config = db.load_config()
 TOPICS: dict = config.get("topics", {})
-CHECK_INTERVAL = config.get("gmail", {}).get("check_interval_seconds", 300)
+CHECK_INTERVAL = config.get("gmail", {}).get("check_interval_seconds", 30)
 MAX_RESULTS = config.get("gmail", {}).get("max_results_per_check", 10)
 
 # ============ Logging ============
@@ -46,14 +47,6 @@ console.setLevel(logging.INFO)
 logging.getLogger().addHandler(console)
 logger = logging.getLogger(__name__)
 
-_gmail_service = None
-
-def get_gmail():
-    global _gmail_service
-    if _gmail_service is None:
-        _gmail_service = gmail.get_gmail_service()
-    return _gmail_service
-
 def topic_name_for_id(topic_id: int) -> str:
     for name, tid in TOPICS.items():
         if tid == topic_id:
@@ -65,18 +58,26 @@ def topic_name_for_id(topic_id: int) -> str:
 async def check_gmail_job(context: ContextTypes.DEFAULT_TYPE):
     """يفحص الإيميلات الجديدة كل X ثانية"""
     try:
-        service = get_gmail()
-        messages = gmail.list_unread_messages(service, max_results=MAX_RESULTS)
+        messages = gmail.list_unread_messages(max_results=MAX_RESULTS)
 
-        for m in messages:
-            msg_id = m["id"]
-            full_msg = gmail.get_message(service, msg_id)
+        for msg_meta in messages:
+            msg_id = msg_meta["id"]
+            
+            # تحقق: موجود في pending؟
+            if db.get_pending_email(msg_id):
+                gmail.mark_as_read(msg_id)
+                continue
+
+            # جلب الإيميل الكامل
+            full_msg = gmail.get_message(msg_id)
+            if not full_msg:
+                continue
+
             headers = gmail.extract_headers(full_msg)
             sender_name, sender_email = gmail.parse_sender(headers["from"])
             subject = headers["subject"]
             body = gmail.extract_body(full_msg)
-            attachments_meta = gmail.extract_attachments_meta(full_msg)
-
+            attachments_meta = gmail.extract_attachments_meta(full_msg, msg_id)
             entry = {
                 "id": msg_id,
                 "sender_name": sender_name,
@@ -86,19 +87,19 @@ async def check_gmail_job(context: ContextTypes.DEFAULT_TYPE):
                 "attachments": attachments_meta,
             }
 
-            # تحقق: موجود في pending؟
-            if db.get_pending_email(msg_id):
-                gmail.mark_as_read(service, msg_id)
-                continue
-
             # تحقق: Private Email؟
             if db.is_private_email(subject) or db.is_private_email(body):
                 await context.bot.send_message(
                     chat_id=ADMIN_ID,
-                    text=f"🔒 <b>إيميل خاص</b>\n\nمن: {sender_name}\nالموضوع: {subject}",
-                    parse_mode='HTML'
+                    text=(
+                        f"🔒 <b>إيميل خاص</b>\n\n"
+                        f"من: {html.escape(sender_name)}\n"
+                        f"الموضوع: {html.escape(subject)}"
+                    ),
+                    parse_mode="HTML"
                 )
-                gmail.mark_as_read(service, msg_id)
+                
+                gmail.mark_as_read(msg_id)
                 logger.info(f"🔒 إيميل خاص: {sender_email}")
                 continue
 
@@ -106,13 +107,13 @@ async def check_gmail_job(context: ContextTypes.DEFAULT_TYPE):
             permanent = db.get_permanent_professor(sender_email)
 
             if permanent:
-                await send_email_content(context, service, entry, permanent["topic_id"], permanent["topic_name"])
-                gmail.mark_as_read(service, msg_id)
+                await send_email_content(context, entry, permanent["topic_id"], permanent["topic_name"])
+                gmail.mark_as_read(msg_id)
                 db.add_to_history(entry, "approved")
                 logger.info(f"✅ تم الإرسال مباشرة (Permanent): {sender_email}")
             else:
                 db.add_pending_email(entry)
-                gmail.mark_as_read(service, msg_id)
+                gmail.mark_as_read(msg_id)
                 await notify_pending(context, entry)
                 logger.info(f"⏳ أضيف للـ pending: {sender_email}")
 
@@ -123,13 +124,13 @@ async def check_gmail_job(context: ContextTypes.DEFAULT_TYPE):
         except Exception:
             pass
 
-async def send_email_content(context, service, entry: dict, topic_id: int, topic_name: str):
+async def send_email_content(context, entry: dict, topic_id: int, topic_name: str):
     """يبعث محتوى الإيميل (مرفقات + نص) لـ Topic معين"""
     sent_something = False
 
     for att_meta in entry["attachments"]:
         try:
-            data = gmail.download_attachment(service, entry["id"], att_meta["attachment_id"])
+            data = gmail.download_attachment(None, att_meta)  # IMAP: pass None for service
             file_path = process_attachment(att_meta["filename"], att_meta["mime_type"], data)
             is_image = Path(file_path).suffix.lower() in (".png", ".jpg", ".jpeg", ".gif", ".webp")
             await send_file_to_topic(
@@ -168,23 +169,46 @@ async def send_file_to_topic(context, file_path, topic_id, caption="", is_photo=
 
 async def notify_pending(context, entry: dict):
     """يبعث تنبيه للأدمن مع أزرار موافق/رفض"""
-    preview = entry["body"][:150] + ("..." if len(entry["body"]) > 150 else "")
-    att_info = f"\n📎 مرفقات: {len(entry['attachments'])}" if entry["attachments"] else ""
+
+    preview = entry["body"][:150] + (
+        "..." if len(entry["body"]) > 150 else ""
+    )
+
+    preview = html.escape(preview)
+    sender_name = html.escape(entry["sender_name"])
+    sender_email = html.escape(entry["sender_email"])
+    subject = html.escape(entry["subject"])
+
+    att_info = (
+        f"\n📎 مرفقات: {len(entry['attachments'])}"
+        if entry["attachments"]
+        else ""
+    )
 
     text = (
         f"📧 <b>إيميل جديد - محتاج موافقة</b>\n\n"
-        f"👤 من: {entry['sender_name']} ({entry['sender_email']})\n"
-        f"📌 الموضوع: {entry['subject']}"
+        f"👤 من: {sender_name} ({sender_email})\n"
+        f"📌 الموضوع: {subject}"
         f"{att_info}\n\n"
         f"📝 معاينة:\n<i>{preview or '(بدون نص)'}</i>"
     )
 
     keyboard = [[
-        InlineKeyboardButton("✅ وافق", callback_data=f"appr:{entry['id']}"),
-        InlineKeyboardButton("❌ رفض", callback_data=f"rej:{entry['id']}"),
+        InlineKeyboardButton(
+            "✅ وافق",
+            callback_data=f"appr:{entry['id']}"
+        ),
+        InlineKeyboardButton(
+            "❌ رفض",
+            callback_data=f"rej:{entry['id']}"
+        ),
     ]]
+
     await context.bot.send_message(
-        ADMIN_ID, text, parse_mode="HTML", reply_markup=InlineKeyboardMarkup(keyboard)
+        ADMIN_ID,
+        text,
+        parse_mode="HTML",
+        reply_markup=InlineKeyboardMarkup(keyboard)
     )
 
 # ============ أزرار Telegram (Callbacks) ============
@@ -230,8 +254,7 @@ async def button_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
             await query.edit_message_text(text="⚠️ الإيميل ماعادش موجود")
             return
 
-        service = get_gmail()
-        await send_email_content(context, service, entry, topic_id, topic_name)
+        await send_email_content(context, entry, topic_id, topic_name)
         db.add_to_history(entry, "approved")
         db.remove_pending_email(email_id)
 
@@ -328,7 +351,7 @@ async def main():
     app.job_queue.run_repeating(check_gmail_job, interval=CHECK_INTERVAL, first=10)
     app.job_queue.run_daily(auto_cleanup_job, time=time(hour=0, minute=0))
 
-    logger.info(f"🚀 البوت بدأ الشغل (فحص كل {CHECK_INTERVAL} ثانية)")
+    logger.info(f"🚀 البوت بدأ الشغل (فحص كل {CHECK_INTERVAL} ثانية) - IMAP Mode")
     await app.run_polling()
 
 if __name__ == "__main__":

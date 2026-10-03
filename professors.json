@@ -1,11 +1,53 @@
 {
   "permanent": [
     {
-      "email": "ibrahimboudjenane10@gmail.com",
-      "name": "ibrahim boudjenane",
-      "topic_name": "Resources",
-      "topic_id": 19,
-      "added_on": "2026-09-25T10:05:18"
+      "email": "n_benabdallah@yahoo.fr",
+      "name": "Nadia Benabdallah",
+      "topic_name": "Analog Electronics",
+      "topic_id": 5,
+      "added_on": "2026-10-02T18:37:46"
+    },
+    {
+      "email": "mimouni_faiza@hotmail.fr",
+      "name": "faiza mimouni",
+      "topic_name": "Language & Communication",
+      "topic_id": 7,
+      "added_on": "2026-10-02T18:55:32"
+    },
+    {
+      "email": "ab.kerboua@gmail.com",
+      "name": "Kerboua Abdelfettah",
+      "topic_name": "Electrotechnics",
+      "topic_id": 3,
+      "added_on": "2026-10-03T10:53:47"
+    },
+    {
+      "email": "zkaraouzene@gmail.com",
+      "name": "zoheir karaouzene",
+      "topic_name": "Software Engineering",
+      "topic_id": 6,
+      "added_on": "2026-10-03T10:54:48"
+    },
+    {
+      "email": "didi.ibtissem@gmail.com",
+      "name": "Ibtissem DIDI",
+      "topic_name": "Linear Control Systems",
+      "topic_id": 2,
+      "added_on": "2026-10-03T10:56:07"
+    },
+    {
+      "email": "mohammed.sahlaoui@gmail.com",
+      "name": "Mohammed Sahlaoui",
+      "topic_name": "Signal Theory",
+      "topic_id": 4,
+      "added_on": "2026-10-03T10:57:30"
+    },
+    {
+      "email": "bachiriwahiba27@gmail.com",
+      "name": "Wahiba Bachiri",
+      "topic_name": "python",
+      "topic_id": 131,
+      "added_on": "2026-10-03T11:01:56"
     }
   ]
 }
