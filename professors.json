@@ -1,54 +1,112 @@
 {
   "permanent": [
     {
-      "email": "n_benabdallah@yahoo.fr",
-      "name": "Nadia Benabdallah",
-      "topic_name": "Analog Electronics",
-      "topic_id": 5,
-      "added_on": "2026-10-02T18:37:46"
+      "email": "bachiriwahiba27@gmail.com",
+      "name": "Wahiba Bachiri",
+      "topic_name": "python->cours",
+      "topic_id": 131,
+      "added_on": "2026-10-03T11:01:56"
     },
     {
       "email": "mimouni_faiza@hotmail.fr",
       "name": "faiza mimouni",
-      "topic_name": "Language & Communication",
+      "topic_name": "Language & Communication->cours",
       "topic_id": 7,
       "added_on": "2026-10-02T18:55:32"
     },
     {
       "email": "ab.kerboua@gmail.com",
       "name": "Kerboua Abdelfettah",
-      "topic_name": "Electrotechnics",
+      "topic_name": "Electrotechnics->cours",
       "topic_id": 3,
       "added_on": "2026-10-03T10:53:47"
     },
     {
       "email": "zkaraouzene@gmail.com",
       "name": "zoheir karaouzene",
-      "topic_name": "Software Engineering",
+      "topic_name": "Software Engineering->cours",
       "topic_id": 6,
       "added_on": "2026-10-03T10:54:48"
     },
     {
+      "email": "mohammed.sahlaoui@gmail.com",
+      "name": "Mohammed Sahlaoui",
+      "topic_name": "Signal Theory->cours",
+      "topic_id": 4,
+      "added_on": "2026-10-03T10:57:30"
+    },
+     {
+      "email": "kadaoui.essat@gmail.com",
+      "name": "Elyasmine Kadaoui-Elaïdi",
+      "topic_name": "Accounting & Business Management->cours",
+      "topic_id": 8,
+      "added_on": "2026-10-22T15:05:42"
+    },
+    {
+      "email": "n_benabdallah@yahoo.fr",
+      "name": "Nadia Benabdallah",
+      "topic_name": "Analog Electronics->cours/TD",
+      "topic_id": 5,
+      "added_on": "2026-10-02T18:37:46"
+    },
+    {
       "email": "didi.ibtissem@gmail.com",
       "name": "Ibtissem DIDI",
-      "topic_name": "Linear Control Systems",
+      "topic_name": "Linear Control Systems->cours/TD",
       "topic_id": 2,
       "added_on": "2026-10-03T10:56:07"
     },
     {
-      "email": "mohammed.sahlaoui@gmail.com",
-      "name": "Mohammed Sahlaoui",
-      "topic_name": "Signal Theory",
-      "topic_id": 4,
-      "added_on": "2026-10-03T10:57:30"
+      "email":"faresmeziani1@gmail.com",
+      "name":"fares meziani",
+      "topic_name":"Electrotechnics->TP/TD",
+      "topic_id":3,
+      "added_on":"2026-10-02t18:36:13"
+    },
+    
+    {
+      "email":"mamouuunbouchra13@gmail.com",
+      "name":"bouchra mamoun",
+      "topic_name":"Signal Theory->TD",
+      "topic_id":4,
+      "added_on":"2026-10-02t18:0:13"
     },
     {
-      "email": "bachiriwahiba27@gmail.com",
-      "name": "Wahiba Bachiri",
-      "topic_name": "python",
-      "topic_id": 131,
-      "added_on": "2026-10-03T11:01:56"
+      "email": "bouguettaya.walid@gmail.com",
+      "name": "Ali Walid",
+      "topic_name": "Software Engineering->TP",
+      "topic_id": 6,
+      "added_on": "2026-10-22T15:01:51"
+    },
+    {
+      "email": "salimbelar2003@yahoo.fr",
+      "name": "salim belarouci",
+      "topic_name": "Signal Theory->TP",
+      "topic_id": 4,
+      "added_on": "2026-10-22T15:04:22"
+    },
+    {
+      "email": "arichi.fay@gmail.com",
+      "name": "Fayssal Arichi",
+      "topic_name": "Linear Control Systems->TP",
+      "topic_id": 2,
+      "added_on": "2026-10-22T15:09:24"
+    },
+    {
+      "email":"ghembaza.fayza@yahoo.fr",
+      "name":"ghembaza fayza",
+      "topic_name":"python->TP",
+      "topic_id":131,
+      "added_on":"2026-10-02t18:36:45"
+    },
+    
+    {
+      "email":"memohamedttl@gmail.com",
+      "name":"Mhammedi Mohammed",
+      "topic_name":"Analog Electronics->TP",
+      "topic_id":5,
+      "added_on":"2026-10-02t18:38:15"
     }
+    
   ]
 }
-
