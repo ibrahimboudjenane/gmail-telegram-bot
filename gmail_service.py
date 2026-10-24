@@ -1,9 +1,10 @@
 """
-gmail_service.py (IMAP Version) - مع حذف الـ quoted text من الـ replies
+gmail_service.py (IMAP Version) - مع فك ترميز MIME وحذف الـ quoted text
 """
 
 import imaplib
 import email
+from email.header import decode_header, make_header
 from email.mime.text import MIMEText
 from typing import List, Dict, Optional
 from pathlib import Path
@@ -19,6 +20,19 @@ load_dotenv(BASE_DIR / ".env")
 
 GMAIL_EMAIL = os.getenv("GMAIL_EMAIL", "automaticdelegate@gmail.com")
 GMAIL_PASSWORD = os.getenv("GMAIL_PASSWORD", "").replace(" ", "")
+
+
+# ============ فك ترميز MIME ============
+
+def decode_mime(value: str) -> str:
+    """فك ترميز الـ headers (=?UTF-8?B?...?=) إلى نص مقروء."""
+    if not value:
+        return ""
+    try:
+        return str(make_header(decode_header(value)))
+    except Exception:
+        return value
+
 
 # ============ IMAP Connection ============
 
@@ -36,6 +50,7 @@ def get_imap_connection():
         logger.error(f"❌ Connection Error: {e}")
         raise
 
+
 # ============ قراءة الإيميلات ============
 
 def list_unread_messages(max_results: int = 10) -> List[Dict]:
@@ -44,7 +59,6 @@ def list_unread_messages(max_results: int = 10) -> List[Dict]:
         imap = get_imap_connection()
         imap.select("INBOX")
 
-        # ابحث عن رسائل Unread
         status, email_ids = imap.search(None, 'UNSEEN')
 
         if status != 'OK':
@@ -54,13 +68,9 @@ def list_unread_messages(max_results: int = 10) -> List[Dict]:
             return []
 
         email_id_list = email_ids[0].split()
-
-        # خذ آخر X رسائل
         email_id_list = email_id_list[-max_results:]
 
-        messages = []
-        for email_id in email_id_list:
-            messages.append({"id": email_id.decode()})
+        messages = [{"id": email_id.decode()} for email_id in email_id_list]
 
         imap.close()
         imap.logout()
@@ -71,6 +81,7 @@ def list_unread_messages(max_results: int = 10) -> List[Dict]:
     except Exception as e:
         logger.error(f"❌ List Error: {e}")
         return []
+
 
 def get_message(email_id: str) -> Optional[email.message.Message]:
     """جلب الإيميل الكامل"""
@@ -98,19 +109,21 @@ def get_message(email_id: str) -> Optional[email.message.Message]:
         logger.error(f"❌ Fetch Error: {e}")
         return None
 
+
 # ============ استخراج البيانات ============
 
 def extract_headers(message) -> Dict[str, str]:
-    """استخراج الـ Headers الأساسية"""
+    """استخراج الـ Headers الأساسية مع فك الترميز"""
     return {
-        "from": message.get("From", "Unknown"),
-        "subject": message.get("Subject", "(بدون موضوع)"),
-        "to": message.get("To", ""),
+        "from": decode_mime(message.get("From", "Unknown")),
+        "subject": decode_mime(message.get("Subject", "(بدون موضوع)")),
+        "to": decode_mime(message.get("To", "")),
         "date": message.get("Date", ""),
     }
 
+
 def parse_sender(from_header: str) -> tuple:
-    """تحليل From header -> (name, email)
+    """تحليل From -> (الاسم, الإيميل)
     مثال: 'Ibrahim <ibrahimboudjenane10@gmail.com>' -> ('Ibrahim', 'ibrahimboudjenane10@gmail.com')
     """
     try:
@@ -118,92 +131,67 @@ def parse_sender(from_header: str) -> tuple:
             name = from_header.split('<')[0].strip().strip('"')
             email_addr = from_header.split('<')[1].split('>')[0].strip()
             return name or email_addr, email_addr.lower()
-        else:
-            return from_header, from_header.lower()
-    except:
+        return from_header, from_header.lower()
+    except Exception:
         return from_header, from_header.lower()
 
+
 def extract_body(message) -> str:
-    """استخراج نص الإيميل (text/plain أولاً، ثم HTML)
-    مع حذف الـ quoted text من الـ replies
-    """
+    """استخراج نص الإيميل (text/plain أولاً، ثم HTML) مع حذف الـ quoted text"""
     body = ""
 
     if message.is_multipart():
-        # جزّء multipart: ابحث عن text/plain
         for part in message.walk():
             if part.get_content_type() == "text/plain":
                 try:
                     body = part.get_payload(decode=True).decode('utf-8', errors='ignore')
                     break
-                except:
+                except Exception:
                     pass
-            # fallback: HTML
             elif part.get_content_type() == "text/html" and not body:
                 try:
                     html_body = part.get_payload(decode=True).decode('utf-8', errors='ignore')
-                    # نظّف HTML البسيط
-                    import re
-                    body = re.sub('<[^<]+?>', '', html_body)
+                    body = re.sub(r'<[^<]+?>', '', html_body)
                     break
-                except:
+                except Exception:
                     pass
     else:
-        # simple text message
         try:
             body = message.get_payload(decode=True).decode('utf-8', errors='ignore')
-        except:
+        except Exception:
             body = message.get_payload()
 
-    # ✅ حذف الـ quoted text (الرسائل السابقة)
     body = remove_quoted_text(body)
 
     return body.strip() if body else ""
 
 
+QUOTE_MARKERS = [
+    re.compile(r"\n\s*Le [\s\S]{0,250}?a écrit\s*:"),                      # فرنسي، متعدد الأسطر
+    re.compile(r"\n\s*On [\s\S]{0,250}?wrote:"),                           # إنجليزي
+    re.compile(r"\n\s*-{2,}\s*Message d.origine\s*-{2,}", re.IGNORECASE),  # Message d'origine
+    re.compile(r"\n\s*_{5,}"),                                             # خط فاصل
+    re.compile(r"\n\s*De ?:[\s\S]{0,300}?Envoy[ée] ?:", re.IGNORECASE),    # ترويسة Outlook بالفرنسية
+]
+
+
 def remove_quoted_text(text: str) -> str:
-    """حذف الـ quoted text من الـ replies
-    يحذف أي شيء بعد:
-    - On ... wrote:
-    - -------- Original Message --------
-    - ___________________________________
-    - > (في بداية السطر)
-    """
-    lines = text.split('\n')
-    result = []
-    in_quote = False
+    """حذف النص المقتبس من الردود (يبقى الرد الجديد فقط)."""
+    if not text:
+        return ""
 
-    for line in lines:
-        # علامات بداية الـ quote
-        if any(marker in line for marker in [
-            'On ',
-            'wrote:',
-            '-------- Original Message --------',
-            '_______________________________',
-            'From:',
-            'Sent:',
-            'To:',
-            'Subject:'
-        ]):
-            in_quote = True
+    # 1) القطع عند أول علامة اقتباس
+    cut_at = len(text)
+    for pattern in QUOTE_MARKERS:
+        m = pattern.search(text)
+        if m and m.start() < cut_at:
+            cut_at = m.start()
+    text = text[:cut_at]
 
-        # علامات الـ quoted lines (> في البداية)
-        if line.strip().startswith('>'):
-            in_quote = True
+    # 2) حذف الأسطر المقتبسة التي تبدأ بـ ">"
+    lines = [l for l in text.split('\n') if not l.lstrip().startswith('>')]
 
-        # إذا ما في quote، أضف السطر
-        if not in_quote:
-            result.append(line)
-
-        # إذا كان السطر فارغ، نهاية الـ quote section
-        if in_quote and line.strip() == '':
-            in_quote = False
-
-    # احذف الأسطر الفارغة في النهاية
-    while result and result[-1].strip() == '':
-        result.pop()
-
-    return '\n'.join(result)
+    return '\n'.join(lines).strip()
 
 
 def extract_attachments_meta(message, email_id=None) -> List[Dict]:
@@ -214,18 +202,17 @@ def extract_attachments_meta(message, email_id=None) -> List[Dict]:
         for part in message.walk():
             if part.get_content_disposition() == "attachment":
                 filename = part.get_filename()
-
                 if filename:
                     payload = part.get_payload(decode=True)
-
                     attachments.append({
-                        "filename": filename,
+                        "filename": decode_mime(filename),
                         "mime_type": part.get_content_type(),
                         "size": len(payload) if payload else 0,
                         "email_id": email_id,
                     })
 
     return attachments
+
 
 def download_attachment(service, att_meta: Dict) -> bytes:
     """تحميل المرفق من Gmail باستخدام email_id و filename
@@ -255,14 +242,12 @@ def download_attachment(service, att_meta: Dict) -> bytes:
 
         for part in message.walk():
             if part.get_content_disposition() == "attachment":
-                part_filename = part.get_filename()
+                part_filename = decode_mime(part.get_filename() or "")
 
                 if part_filename == filename:
                     data = part.get_payload(decode=True) or b""
-
                     imap.close()
                     imap.logout()
-
                     return data
 
         imap.close()
@@ -290,6 +275,7 @@ def mark_as_read(email_id: str):
     except Exception as e:
         logger.error(f"❌ Mark Read Error: {e}")
 
+
 def archive_email(email_id: str):
     """نقل الإيميل للأرشيف"""
     try:
@@ -304,6 +290,7 @@ def archive_email(email_id: str):
     except Exception as e:
         logger.error(f"❌ Archive Error: {e}")
 
+
 # ============ اختبار الاتصال ============
 
 def test_connection() -> bool:
@@ -317,6 +304,7 @@ def test_connection() -> bool:
     except Exception as e:
         print(f"❌ Connection Failed: {e}")
         return False
+
 
 if __name__ == "__main__":
     test_connection()
